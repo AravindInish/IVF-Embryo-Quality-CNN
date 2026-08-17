@@ -1,256 +1,293 @@
-# 🧬 IVF Embryo Quality Predictor
-
 <div align="center">
 
-# 🧬 IVF Embryo Quality Predictor
+# 🧬 IVF EMBRYO QUALITY PREDICTOR
 
-### 🧠 Deep Learning • Computer Vision • CNN • TensorFlow • Keras
-
-<br>
-
-![Python](https://img.shields.io/badge/PYTHON-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-2.x-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/KERAS-DEEP%20LEARNING-D00000?style=for-the-badge\&logo=keras\&logoColor=white)
-![Streamlit](https://img.shields.io/badge/STREAMLIT-DEPLOYMENT-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)
+### `Deep Learning` · `Computer Vision` · `CNN` · `TensorFlow` · `Keras`
 
 <br>
 
-![NumPy](https://img.shields.io/badge/NUMPY-NUMERICAL%20COMPUTING-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Pillow](https://img.shields.io/badge/PILLOW-IMAGE%20PROCESSING-3776AB?style=for-the-badge)
-![Kaggle](https://img.shields.io/badge/KAGGLE-MODEL%20SOURCE-20BEFF?style=for-the-badge\&logo=kaggle\&logoColor=white)
+<img src="https://img.shields.io/badge/AI-Medical%20Computer%20Vision-00C896?style=for-the-badge&logo=googlebard&logoColor=white">
+<img src="https://img.shields.io/badge/Deep%20Learning-CNN-8A2BE2?style=for-the-badge&logo=tensorflow&logoColor=white">
+<img src="https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white">
+<img src="https://img.shields.io/badge/Keras-Neural%20Network-D00000?style=for-the-badge&logo=keras&logoColor=white">
+
+<br>
+
+<img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-Image%20Processing-013243?style=for-the-badge&logo=numpy&logoColor=white">
+<img src="https://img.shields.io/badge/Pillow-Computer%20Vision-3776AB?style=for-the-badge">
 
 <br><br>
 
 ---
 
-### 🔬 AI-Powered Embryo Image Classification
+## 🔬 AI-POWERED EMBRYO IMAGE ANALYSIS
 
-**A Deep Learning application that analyzes embryo images using a pretrained CNN model and generates an automated embryo-quality prediction.**
+### Turning biological images into computational predictions.
+
+**Upload an embryo image → preprocess it → pass it through a CNN → generate a quality prediction → visualize the result through Streamlit.**
 
 <br>
 
-**Computer Vision → Image Processing → CNN Inference → Prediction → Interactive Web Application**
+> 🧬 **A Deep Learning prototype exploring Computer Vision for IVF embryo image classification.**
 
----
+<br>
 
 </div>
 
 ---
 
-# 🧬 Project Overview
+# 🧠 PROJECT AT A GLANCE
 
-**IVF Embryo Quality Predictor** is a Deep Learning and Computer Vision project that explores the use of **Convolutional Neural Networks (CNNs)** for automated embryo image classification.
+<table>
+<tr>
+<td width="50%">
 
-The system accepts an embryo image, performs standardized preprocessing, passes the processed image through a pretrained TensorFlow/Keras model, and presents the resulting prediction through an interactive **Streamlit** application.
+### 🎯 Objective
 
-> **Built as an AI/ML research and educational prototype exploring medical image classification.**
+Build an AI-powered image classification pipeline capable of analyzing embryo images using a pretrained CNN model.
 
----
+</td>
 
-# 🎯 What This Project Does
+<td width="50%">
 
-```text
-                  🧬 EMBRYO IMAGE
-                         │
-                         ▼
-                ┌─────────────────┐
-                │  Image Upload   │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │ RGB Conversion  │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │ Resize 224×224  │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │ Normalize /255  │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │   CNN MODEL     │
-                │   🧠 TensorFlow │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │   Prediction    │
-                └────────┬────────┘
-                         │
-                         ▼
-                ┌─────────────────┐
-                │ Streamlit UI    │
-                └─────────────────┘
-```
+### ⚡ Approach
+
+Use standardized image preprocessing followed by TensorFlow/Keras inference and an interactive Streamlit interface.
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### 🖼️ Input
+
+Embryo images in:
+
+`JPG` · `JPEG` · `PNG`
+
+</td>
+
+<td>
+
+### 📊 Output
+
+A model prediction value interpreted by the current application using a demonstration threshold.
+
+</td>
+</tr>
+</table>
 
 ---
 
-# ⚡ Core Capabilities
+# 🌌 THE IDEA
 
 <div align="center">
 
-|   🧠 Deep Learning  | 🖼️ Computer Vision |     🌐 Deployment     |
-| :-----------------: | :-----------------: | :-------------------: |
-| CNN-based inference | Image preprocessing | Streamlit application |
-|   TensorFlow/Keras  |    RGB conversion   |     Interactive UI    |
-|   Pretrained model  |   224×224 resizing  |  Real-time prediction |
+```text
+                 🧬 BIOLOGICAL IMAGE
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ COMPUTER VISION │
+                └────────┬────────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ DEEP LEARNING   │
+                │      CNN        │
+                └────────┬────────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │   PREDICTION    │
+                └────────┬────────┘
+                         │
+                         ▼
+                ┌─────────────────┐
+                │ AI APPLICATION   │
+                │   STREAMLIT      │
+                └─────────────────┘
+```
+
+### **Image → Intelligence → Prediction**
 
 </div>
 
 ---
 
-# 🏗️ System Architecture
+# 🚀 KEY FEATURES
+
+<div align="center">
+
+|       🧬      |        🧠        |          🖼️         |          ⚡         |        🌐        |
+| :-----------: | :--------------: | :------------------: | :----------------: | :--------------: |
+| **IVF Focus** |   **CNN Model**  | **Image Processing** | **Fast Inference** | **Streamlit UI** |
+| Embryo Images | TensorFlow/Keras |      224×224 RGB     |    Cached Model    |  Interactive App |
+
+</div>
+
+---
+
+# 🏗️ SYSTEM ARCHITECTURE
 
 ```mermaid
 flowchart TB
 
-    USER["👤 USER"]
+    U["👤 USER"]
 
-    UPLOAD["📤 Upload Embryo Image"]
+    I["📤 EMBRYO IMAGE"]
 
-    PREPROCESS["⚙️ IMAGE PREPROCESSING"]
+    P["⚙️ PREPROCESSING"]
 
-    RGB["🎨 RGB Conversion"]
-    RESIZE["📐 Resize to 224 × 224"]
-    ARRAY["🔢 NumPy Conversion"]
-    NORMALIZE["⚖️ Normalize Pixel Values"]
-    BATCH["📦 Add Batch Dimension"]
+    P1["🎨 RGB Conversion"]
+    P2["📐 Resize 224 × 224"]
+    P3["🔢 NumPy Array"]
+    P4["⚖️ Normalize / 255"]
+    P5["📦 Add Batch Dimension"]
 
-    MODEL["🧠 PRETRAINED CNN MODEL"]
+    AI["🧠 CNN MODEL"]
 
-    TF["TensorFlow / Keras"]
-    INFERENCE["Model Inference"]
+    T["TensorFlow / Keras"]
+    INF["⚡ Inference"]
 
-    OUTPUT["📊 PREDICTION"]
+    OUT["📊 PREDICTION"]
 
-    STREAMLIT["🌐 STREAMLIT INTERFACE"]
+    APP["🌐 STREAMLIT APPLICATION"]
 
-    USER --> UPLOAD
-    UPLOAD --> PREPROCESS
+    U --> I
+    I --> P
 
-    PREPROCESS --> RGB
-    RGB --> RESIZE
-    RESIZE --> ARRAY
-    ARRAY --> NORMALIZE
-    NORMALIZE --> BATCH
+    P --> P1
+    P1 --> P2
+    P2 --> P3
+    P3 --> P4
+    P4 --> P5
 
-    BATCH --> MODEL
-    MODEL --> TF
-    TF --> INFERENCE
-    INFERENCE --> OUTPUT
-    OUTPUT --> STREAMLIT
+    P5 --> AI
+    AI --> T
+    T --> INF
+    INF --> OUT
+    OUT --> APP
 ```
 
 ---
 
-# 🔬 Deep Learning Pipeline
+# 🔥 END-TO-END AI PIPELINE
 
-### End-to-End Processing
+<div align="center">
+
+```text
+┌───────────────┐
+│ 🧬 IMAGE      │
+│     INPUT     │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 🎨 RGB        │
+│ CONVERSION    │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 📐 RESIZE     │
+│  224 × 224    │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 🔢 NUMPY      │
+│ CONVERSION    │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ ⚖️ NORMALIZE  │
+│    /255       │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 🧠 CNN        │
+│   INFERENCE   │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 📊 PREDICTION │
+└───────┬───────┘
+        │
+        ▼
+┌───────────────┐
+│ 🌐 STREAMLIT  │
+│    RESULT     │
+└───────────────┘
+```
+
+</div>
+
+---
+
+# 🧬 HOW THE MODEL WORKS
+
+The application downloads the pretrained model through **KaggleHub** and loads it using TensorFlow/Keras.
+
+```python
+path = kagglehub.model_download(
+    "meenalsinha/ivf-embryo-quality-cnn/tensorFlow2/default/1"
+)
+
+model = tf.keras.models.load_model(
+    path + "/ivf_embryo_model.h5"
+)
+```
+
+### Model Flow
 
 ```mermaid
 flowchart LR
 
-    A["🧬 Input Image"]
-    B["🖼️ PIL"]
-    C["224×224"]
-    D["RGB"]
-    E["NumPy"]
-    F["Normalize"]
-    G["CNN"]
-    H["Prediction"]
-    I["📊 Result"]
-
-    A --> B --> C --> D --> E --> F --> G --> H --> I
+    A["KaggleHub"] --> B["ivf_embryo_model.h5"]
+    B --> C["TensorFlow / Keras"]
+    C --> D["Loaded CNN"]
+    D --> E["Image Inference"]
+    E --> F["Prediction Tensor"]
 ```
 
 ---
 
-# 🧠 Model Architecture
+# 🖼️ IMAGE PREPROCESSING
 
-The project uses a **pretrained TensorFlow/Keras model** for embryo image inference.
+Every uploaded image follows the same preprocessing pipeline.
 
-The model is loaded dynamically and used directly for prediction.
-
-```python
-model = tf.keras.models.load_model(model_file)
-```
-
-The inference pipeline receives an image tensor with the expected spatial dimensions:
-
-```text
-Input
- │
- ├── Height: 224
- ├── Width : 224
- └── Channels: 3
-        │
-        ▼
-   CNN MODEL
-        │
-        ▼
- Prediction Tensor
-```
-
-### Model Input
-
-| Parameter        | Value              |
-| ---------------- | ------------------ |
-| Image Height     | `224 px`           |
-| Image Width      | `224 px`           |
-| Color Channels   | `3 — RGB`          |
-| Pixel Range      | `0 – 255`          |
-| Normalized Range | `0 – 1`            |
-| Framework        | TensorFlow / Keras |
-
-> The notebook does not expose the complete layer-by-layer architecture or original training metrics. Therefore, this README intentionally does not invent CNN layer counts, parameter counts, accuracy, or dataset statistics.
-
----
-
-# 🖼️ Image Processing
-
-Every uploaded image passes through a standardized preprocessing pipeline.
-
-### Step 01 — Image Upload
-
-Supported formats:
-
-```text
-JPG
-JPEG
-PNG
-```
-
-### Step 02 — RGB Conversion
+### 01 — RGB Conversion
 
 ```python
 image = Image.open(uploaded_file).convert("RGB")
 ```
 
-### Step 03 — Image Resizing
+### 02 — Resize
 
 ```python
 img_resized = image.resize((224, 224))
 ```
 
-### Step 04 — NumPy Conversion
+### 03 — NumPy Conversion
 
 ```python
 img_array = np.asarray(img_resized)
 ```
 
-### Step 05 — Batch Creation
+### 04 — Batch Dimension
 
 ```python
 img_array = np.expand_dims(img_array, axis=0)
 ```
 
-### Step 06 — Normalization
+### 05 — Normalization
 
 ```python
 img_array = img_array / 255.0
@@ -258,98 +295,166 @@ img_array = img_array / 255.0
 
 ---
 
-# 📊 Prediction Engine
-
-Once preprocessing is complete, the image is passed to the CNN.
-
-```python
-predictions = model.predict(img_array)
-```
-
-The current application interprets the prediction using a demonstration threshold:
-
-```mermaid
-flowchart TD
-
-    A["🧠 CNN Output"] --> B["Prediction Score"]
-
-    B --> C{"Score > 0.5?"}
-
-    C -->|"YES"| D["🟢 High Quality"]
-    C -->|"NO"| E["🟡 Moderate Quality"]
-
-    D --> F["📱 Display Result"]
-    E --> F
-```
-
-### ⚠️ Threshold Note
-
-The `0.5` threshold is part of the **current application logic**. It should not be interpreted as a clinically validated threshold.
-
----
-
-# 🌐 Streamlit Application
-
-The project provides an interactive web interface using **Streamlit**.
-
-### Application Flow
-
-```text
-┌────────────────────────────────────────────┐
-│       🧬 IVF EMBRYO QUALITY PREDICTOR      │
-├────────────────────────────────────────────┤
-│                                            │
-│        Upload an embryo image              │
-│                                            │
-│              📤 Upload                     │
-│                                            │
-│                 ↓                          │
-│                                            │
-│          🖼️ Image Preview                  │
-│                                            │
-│                 ↓                          │
-│                                            │
-│          🧠 CNN Analysis                   │
-│                                            │
-│                 ↓                          │
-│                                            │
-│          📊 Prediction                     │
-│                                            │
-└────────────────────────────────────────────┘
-```
-
----
-
-# 🛠️ Technology Stack
+# 📐 MODEL INPUT SPECIFICATION
 
 <div align="center">
 
-### 🧠 Artificial Intelligence
-
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square\&logo=keras\&logoColor=white)
-
-### 👁️ Computer Vision
-
-![Pillow](https://img.shields.io/badge/Pillow-Image%20Processing-3776AB?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
-
-### 🌐 Application
-
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square\&logo=streamlit\&logoColor=white)
-
-### 🐍 Programming
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+| Parameter        | Specification      |
+| ---------------- | ------------------ |
+| 🖼️ Input Type   | Image              |
+| 📏 Resolution    | `224 × 224`        |
+| 🎨 Channels      | `3 — RGB`          |
+| 🔢 Data Format   | NumPy Array        |
+| ⚖️ Normalization | `/255.0`           |
+| 📦 Batch         | `1`                |
+| 🧠 Framework     | TensorFlow / Keras |
 
 </div>
 
 ---
 
-# 📂 Repository Structure
+# 🧠 INFERENCE ENGINE
+
+After preprocessing, the image is passed into the model:
+
+```python
+predictions = model.predict(img_array)
+```
+
+The application then accesses:
+
+```python
+predictions[0][0]
+```
+
+and applies its current demonstration interpretation.
+
+```mermaid
+flowchart TD
+
+    A["🧠 CNN"]
+    B["Prediction Value"]
+    C{"Value > 0.5?"}
+
+    D["🟢 HIGH QUALITY"]
+    E["🔵 MODERATE QUALITY"]
+
+    A --> B
+    B --> C
+    C -->|YES| D
+    C -->|NO| E
+
+```
+
+> **Important:** `0.5` is an arbitrary demonstration threshold in the current application code, not a clinically validated cutoff.
+
+---
+
+# 🌐 STREAMLIT APPLICATION
+
+The project wraps the model inside an interactive Streamlit application.
+
+### User Experience
 
 ```text
-IVF-Embryo-Quality-Predictor/
+              🌐 STREAMLIT
+                   │
+                   ▼
+        ┌────────────────────┐
+        │ Upload Image 📤    │
+        └─────────┬──────────┘
+                  │
+                  ▼
+        ┌────────────────────┐
+        │ Image Preview 🖼️   │
+        └─────────┬──────────┘
+                  │
+                  ▼
+        ┌────────────────────┐
+        │ AI Processing 🤖   │
+        └─────────┬──────────┘
+                  │
+                  ▼
+        ┌────────────────────┐
+        │ CNN Prediction 🧠  │
+        └─────────┬──────────┘
+                  │
+                  ▼
+        ┌────────────────────┐
+        │ Result Display 📊  │
+        └────────────────────┘
+```
+
+---
+
+# 🎨 VISUAL APPLICATION CONCEPT
+
+```text
+╔══════════════════════════════════════════════════╗
+║                                                  ║
+║        🧬 IVF EMBRYO QUALITY PREDICTOR           ║
+║                                                  ║
+║     Deep Learning × Computer Vision             ║
+║                                                  ║
+╠══════════════════════════════════════════════════╣
+║                                                  ║
+║   📤 UPLOAD EMBRYO IMAGE                         ║
+║                                                  ║
+║        ┌──────────────────────────┐              ║
+║        │                          │              ║
+║        │     🧬 EMBRYO IMAGE      │              ║
+║        │                          │              ║
+║        └──────────────────────────┘              ║
+║                                                  ║
+║                 ↓                                ║
+║                                                  ║
+║            🤖 ANALYZING...                       ║
+║                                                  ║
+║                 ↓                                ║
+║                                                  ║
+║       ┌──────────────────────────┐               ║
+║       │   📊 PREDICTION RESULT   │               ║
+║       │                          │               ║
+║       │    🟢 HIGH QUALITY       │               ║
+║       └──────────────────────────┘               ║
+║                                                  ║
+╚══════════════════════════════════════════════════╝
+```
+
+---
+
+# 🛠️ TECHNOLOGY ECOSYSTEM
+
+<div align="center">
+
+### 🧠 AI / DEEP LEARNING
+
+`TensorFlow` · `Keras`
+
+### 👁️ COMPUTER VISION
+
+`Pillow` · `NumPy`
+
+### 🌐 APPLICATION
+
+`Streamlit`
+
+### 📦 MODEL SOURCE
+
+`KaggleHub`
+
+### 🐍 LANGUAGE
+
+`Python`
+
+</div>
+
+---
+
+# 📁 PROJECT STRUCTURE
+
+```text
+🧬 IVF-Embryo-Quality-Predictor
 │
 ├── 📓 IVF_Embryo_Quality_CNN.ipynb
 │
@@ -358,12 +463,15 @@ IVF-Embryo-Quality-Predictor/
 ├── 🧠 models/
 │   └── ivf_embryo_model.h5
 │
-├── 🖼️ assets/
+├── 🎨 assets/
+│   ├── hero.png
 │   ├── workflow.png
 │   ├── architecture.png
-│   └── application.png
+│   └── demo.png
 │
 ├── 📄 requirements.txt
+│
+├── 🚫 .gitignore
 │
 ├── 📜 LICENSE
 │
@@ -372,148 +480,196 @@ IVF-Embryo-Quality-Predictor/
 
 ---
 
-# 🚀 Getting Started
+# ⚡ QUICK START
 
-## 1. Clone
+### Clone
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/IVF-Embryo-Quality-Predictor.git
-```
-
-```bash
 cd IVF-Embryo-Quality-Predictor
 ```
 
----
-
-## 2. Create Environment
-
-### Windows
-
-```bash
-python -m venv venv
-venv\Scripts\activate
-```
-
-### Linux / macOS
-
-```bash
-python3 -m venv venv
-source venv/bin/activate
-```
-
----
-
-## 3. Install Dependencies
+### Install
 
 ```bash
 pip install tensorflow streamlit pillow numpy kagglehub
 ```
 
-Or:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-# ▶️ Run the Application
+### Launch
 
 ```bash
 streamlit run app.py
 ```
 
-Then open the Streamlit URL displayed in your terminal.
-
 ---
 
-# 🔄 Complete Workflow
+# 🔄 COMPLETE SYSTEM FLOW
 
 ```mermaid
 sequenceDiagram
 
-    participant U as 👤 User
-    participant S as 🌐 Streamlit
-    participant P as ⚙️ Preprocessor
-    participant M as 🧠 CNN
-    participant R as 📊 Result
+    actor User
 
-    U->>S: Upload embryo image
-    S->>P: Send image
-    P->>P: RGB conversion
-    P->>P: Resize 224×224
-    P->>P: Normalize pixels
-    P->>M: Send processed tensor
-    M->>M: CNN inference
-    M->>R: Return prediction
-    R->>S: Display result
-    S->>U: Show prediction
+    participant UI as 🌐 Streamlit
+    participant Prep as ⚙️ Preprocessor
+    participant CNN as 🧠 CNN Model
+    participant Output as 📊 Prediction
+
+    User->>UI: Upload embryo image
+
+    UI->>Prep: Send image
+
+    Prep->>Prep: Convert RGB
+    Prep->>Prep: Resize 224×224
+    Prep->>Prep: Convert to NumPy
+    Prep->>Prep: Normalize /255
+
+    Prep->>CNN: Processed image tensor
+
+    CNN->>CNN: Neural network inference
+
+    CNN->>Output: Prediction value
+
+    Output->>UI: Display result
+
+    UI->>User: Prediction
 ```
 
 ---
 
-# 📈 Future Development
+# 📊 CURRENT PROJECT STATUS
 
-The project can be extended into a significantly more advanced medical-AI research platform.
+<div align="center">
 
-### 🧠 Model Enhancement
+| Component                | Status |
+| :----------------------- | :----: |
+| 🧬 Embryo Image Input    |    ✅   |
+| 🖼️ Image Preprocessing  |    ✅   |
+| 🧠 Pretrained CNN        |    ✅   |
+| ⚡ Model Inference        |    ✅   |
+| 🌐 Streamlit Application |    ✅   |
+| 📊 Prediction Display    |    ✅   |
+| 🔥 Explainable AI        |   🔜   |
+| 📈 Advanced Evaluation   |   🔜   |
+| 🧪 Custom Training       |   🔜   |
+| 🚀 Production Deployment |   🔜   |
 
-* [ ] Train a custom CNN
-* [ ] Compare transfer-learning architectures
-* [ ] Hyperparameter optimization
-* [ ] Cross-validation
-* [ ] Data augmentation
-* [ ] Class balancing
-* [ ] Model calibration
+</div>
 
-### 📊 Evaluation
+---
 
-* [ ] Accuracy
-* [ ] Precision
-* [ ] Recall
-* [ ] F1 Score
-* [ ] ROC-AUC
-* [ ] Confusion Matrix
-* [ ] Precision-Recall Curve
-
-### 🔍 Explainable AI
+# 🔮 ROADMAP
 
 ```mermaid
-flowchart LR
+timeline
 
-    A["🧬 Embryo Image"]
-    B["🧠 CNN"]
-    C["🔥 Grad-CAM"]
-    D["👁️ Attention Heatmap"]
-    E["📊 Explainable Prediction"]
+    title IVF AI Development Roadmap
 
-    A --> B --> C --> D --> E
+    Current : CNN Inference
+            : Image Preprocessing
+            : Streamlit Application
+
+    Next : Model Evaluation
+         : Confusion Matrix
+         : Precision / Recall
+         : ROC-AUC
+
+    Future : Transfer Learning
+           : Data Augmentation
+           : Explainable AI
+           : Grad-CAM
+
+    Advanced : Model Monitoring
+             : API Deployment
+             : Cloud Infrastructure
+             : Production Research
 ```
-
-Future versions could incorporate **Grad-CAM or similar explainability techniques** to visualize image regions influencing model predictions.
-
-### 🌐 Product Improvements
-
-* [ ] Professional dashboard
-* [ ] Prediction confidence visualization
-* [ ] Image history
-* [ ] Batch prediction
-* [ ] Downloadable reports
-* [ ] Model monitoring
-* [ ] Cloud deployment
-* [ ] REST API
-* [ ] Authentication
 
 ---
 
-# 🔐 Security
+# 🔥 FUTURE AI ENHANCEMENTS
 
-### ⚠️ IMPORTANT
+### 🧠 Better Models
 
-Do **not** upload API keys, authentication tokens, passwords, or private credentials to GitHub.
+* Transfer Learning
+* Custom CNN architectures
+* EfficientNet experiments
+* ResNet experiments
+* Hyperparameter optimization
 
-The development notebook contains an `ngrok` authentication token. **Revoke/rotate that token before publishing the notebook publicly.**
+### 📊 Better Evaluation
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC
+* Confusion Matrix
+
+### 👁️ Explainable AI
+
+```text
+       🧬 EMBRYO IMAGE
+              │
+              ▼
+          🧠 CNN
+              │
+              ▼
+          🔥 Grad-CAM
+              │
+              ▼
+      👁️ ATTENTION MAP
+              │
+              ▼
+     📊 EXPLAINABLE OUTPUT
+```
+
+### 🌐 Better Product
+
+* Professional dashboard
+* Confidence visualization
+* Batch image analysis
+* Prediction history
+* Downloadable reports
+* REST API
+* Cloud deployment
+
+---
+
+# ⚕️ RESPONSIBLE AI
+
+<div align="center">
+
+### ⚠️ RESEARCH & EDUCATIONAL USE ONLY
+
+</div>
+
+This project is an **AI/Deep Learning prototype** developed for experimentation and educational purposes.
+
+It should **not** be treated as a medical diagnostic system and should not independently guide clinical decisions.
+
+Real-world IVF embryo assessment requires qualified professionals, laboratory expertise, validated clinical protocols, and appropriate medical context.
+
+---
+
+# 🔐 SECURITY CHECKLIST
+
+Before publishing this repository:
+
+```text
+✅ Remove API keys
+✅ Remove authentication tokens
+✅ Check notebook outputs
+✅ Add .env to .gitignore
+✅ Rotate exposed credentials
+✅ Review Git history
+```
+
+### 🚨 Important
+
+The development notebook contains an `ngrok` authentication token.
+
+**That token should be revoked/rotated before the notebook is published publicly.**
 
 Use environment variables instead:
 
@@ -523,102 +679,66 @@ import os
 NGROK_AUTH_TOKEN = os.getenv("NGROK_AUTH_TOKEN")
 ```
 
-And add sensitive files to `.gitignore`:
+---
+
+# 🧪 RESEARCH DIRECTION
+
+The project can evolve from a simple classifier into a broader **AI-assisted embryo analysis research platform**.
 
 ```text
-.env
-*.key
-secrets/
+                  IVF IMAGE
+                     │
+                     ▼
+             👁️ COMPUTER VISION
+                     │
+                     ▼
+                🧠 CNN MODEL
+                     │
+          ┌──────────┼──────────┐
+          ▼          ▼          ▼
+       QUALITY    FEATURES   EXPLAINABILITY
+          │          │          │
+          └──────────┼──────────┘
+                     ▼
+              📊 AI ANALYSIS
+                     │
+                     ▼
+              🔬 RESEARCH TOOL
 ```
 
 ---
 
-# ⚕️ Responsible AI
+# 💡 WHY THIS PROJECT MATTERS
 
-This project is an **educational and research-oriented prototype**.
+Medical imaging contains enormous amounts of visual information.
 
-It is **not a medical diagnostic system** and should not be used independently for clinical decision-making.
+Deep Learning provides a way to transform:
 
-Embryo assessment involves complex biological, laboratory, and clinical factors. A model prediction should therefore be considered an **experimental AI output**, not a diagnosis or medical recommendation.
+> **Pixels → Features → Patterns → Predictions**
+
+This project demonstrates that pipeline in the context of **embryo image analysis**.
 
 ---
 
-# 🚧 Current Status
+# 👨‍💻 AUTHOR
 
 <div align="center">
 
-| Component             | Status |
-| --------------------- | :----: |
-| Image Upload          |    ✅   |
-| Image Preprocessing   |    ✅   |
-| CNN Inference         |    ✅   |
-| Streamlit Interface   |    ✅   |
-| Prediction Logic      |    ✅   |
-| Explainable AI        |   🔜   |
-| Advanced Metrics      |   🔜   |
-| Custom Model Training |   🔜   |
-| Production Deployment |   🔜   |
+## **ARAVIND**
 
-</div>
+### AI & Data Science
 
----
-
-# 🌟 Why This Project?
-
-Medical imaging is one of the most interesting intersections of:
-
-**Artificial Intelligence + Computer Vision + Biology**
-
-This project explores that intersection by converting visual biological information into a machine-learning prediction pipeline.
-
-```text
-        🧬 BIOLOGY
-            │
-            ▼
-     🖼️ MEDICAL IMAGE
-            │
-            ▼
-    👁️ COMPUTER VISION
-            │
-            ▼
-      🧠 DEEP LEARNING
-            │
-            ▼
-       📊 PREDICTION
-            │
-            ▼
-      🔬 AI RESEARCH
-```
-
----
-
-# 📌 Project Summary
-
-> **IVF Embryo Quality Predictor** demonstrates an end-to-end Deep Learning workflow for embryo image classification — from image preprocessing and CNN inference to an interactive Streamlit application.
-
-### The pipeline:
-
-**Upload → Preprocess → CNN → Predict → Display**
-
----
-
-# 👨‍💻 Author
-
-<div align="center">
-
-## **Aravind**
-
-### AI & Data Science Student
-
-**Artificial Intelligence • Deep Learning • Computer Vision • Data Science**
+`Artificial Intelligence` · `Deep Learning` · `Computer Vision` · `Data Science`
 
 <br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-AravindInish-181717?style=for-the-badge\&logo=github)](https://github.com/AravindInish)
+<a href="https://github.com/AravindInish">
+<img src="https://img.shields.io/badge/GitHub-AravindInish-181717?style=for-the-badge&logo=github">
+</a>
 
 <br><br>
 
-### 🚀 Build. Experiment. Learn. Ship.
+### ⚡ BUILD · EXPERIMENT · LEARN · SHIP
 
 </div>
 
@@ -626,12 +746,16 @@ This project explores that intersection by converting visual biological informat
 
 <div align="center">
 
-### 🧬 IVF Embryo Quality Predictor
+# 🧬 IVF EMBRYO QUALITY PREDICTOR
 
-**Deep Learning × Computer Vision × Medical AI**
+### **Deep Learning × Computer Vision × Medical AI**
 
 <br>
 
-⭐ **If you found this project interesting, consider starring the repository.**
+⭐ **Star the repository if you find the project interesting.**
+
+<br>
+
+`Made with Python • TensorFlow • Keras • Streamlit`
 
 </div>
